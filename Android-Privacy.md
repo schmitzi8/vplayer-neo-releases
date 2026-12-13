@@ -16,7 +16,9 @@ VPlayer Neo lädt keine Aufnahmen auf Server von Dornburg Reisen hoch. Die App e
 
 Die Strecke wird standardmäßig lokal gezeichnet. Ist Google Maps in deiner Version verfügbar, kannst du „Google Maps aktivieren“ in den Einstellungen wählen und dort wieder ausschalten. Erst beim Öffnen einer sichtbaren Karte mit GPS-Daten und aktiver Option startet die App die Kartenansicht von Google. Ohne Verbindung steht dir die lokale Strecke zur Verfügung.
 
-Für die Darstellung übergibt die App dem Google Maps SDK die Positionen der angezeigten Fahrt und den Kartenausschnitt. Die App übergibt keine Videodateien an Google. Die angefragten Ausschnitte und Zoomstufen können den Verlauf einer Fahrt erkennen lassen. Das SDK erfasst die IP-Adresse, eine pseudonyme SDK-Kennung, Geräte- und Anfragedaten sowie bei Fehlern Absturz- und Diagnosedaten. Google kann Karteninteraktionen wie Verschieben und Zoomen erfassen. Google verwendet diese Daten unter anderem für die Bereitstellung, Nutzungsstatistik, Stabilität und Verbesserung seiner Dienste.
+Die App zeichnet die Routenlinie auf deinem Gerät. Bei eingeschalteter Onlinekarte richtet sie den Kartenausschnitt an den Positionen aus der Aufnahme aus und lädt dafür Karteninhalte von Google. Die angefragten Ausschnitte und Zoomstufen können Teile der angezeigten Fahrt erkennen lassen. Die App lädt keine Videodateien zu Google hoch; sie nutzt keine separate Funktion zum Upload der aufgezeichneten GPS-Spur.
+
+Das Google Maps SDK erfasst die IP-Adresse, eine pseudonyme SDK-Kennung, Geräte- und Anfragedaten sowie bei Fehlern Absturz- und Diagnosedaten. Google kann Karteninteraktionen wie Verschieben und Zoomen erfassen. Diese Daten dienen der Darstellung der Karte sowie der Nutzungsstatistik, Stabilität und Verbesserung des Dienstes. VPlayer Neo nutzt die Kartenintegration nicht für Werbung.
 
 Es gelten die Google-Datenschutzerklärung unter https://policies.google.com/privacy und die Nutzungsbedingungen von Google Maps unter https://www.google.com/help/terms_maps/. Angaben zum SDK findest du unter https://developers.google.com/maps/documentation/android-sdk/play-data-disclosure.
 
@@ -48,7 +50,9 @@ VPlayer Neo does not upload recordings to Dornburg Reisen. The app requires no a
 
 The track is drawn locally by default. If Google Maps is available in your build, you can turn “Enable Google Maps” on or off in Settings. The app starts the Google map view only when the option is enabled and a visible map has GPS data. The local track remains available without a connection.
 
-To draw the route, the app passes recorded positions and the map viewport to the Google Maps SDK. It does not pass video files to Google. Requested areas and zoom levels may reveal the route. The SDK collects the IP address, a pseudonymous SDK identifier, device and request metadata and, in case of failures, crash and diagnostic data. Google may collect map interactions such as panning and zooming. Google uses this information to provide its services, measure usage, improve stability and enhance its services.
+The app draws the route line on your device. When online maps are enabled, it uses positions from the recording to position the map and requests map content from Google. The requested areas and zoom levels can reveal parts of the trip being viewed. The app does not upload video files to Google or use a separate feature to upload the recorded GPS track.
+
+The Google Maps SDK collects the IP address, a pseudonymous SDK identifier, device and request metadata and, in case of failures, crash and diagnostic data. Google may collect map interactions such as panning and zooming. These data are used to display the map and to measure usage, maintain stability and improve the service. VPlayer Neo does not use this integration for advertising.
 
 See Google's privacy policy at https://policies.google.com/privacy and Google Maps terms at https://www.google.com/help/terms_maps/. SDK details are available at https://developers.google.com/maps/documentation/android-sdk/play-data-disclosure.
 

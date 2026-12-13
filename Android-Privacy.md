@@ -1,5 +1,75 @@
 # Datenschutzerklärung für VPlayer Neo auf Android
 
+Stand 13. Dezember 2026 · Android-Build 10301
+
+Dornburg Reisen GmbH & Co. KG ist Ansprechpartner für die App. Fragen zum Datenschutz und zur Ausübung deiner Rechte kannst du an Info@dornburg-reisen.de richten.
+
+## Aufnahmen und Gerätezugriff
+
+VPlayer Neo verarbeitet die von dir geöffneten Aufnahmen auf deinem Gerät. Sie können Personen, Fahrzeugdaten, Zeitstempel, Ereignisse und aufgezeichnete GPS-Positionen enthalten. Die App nutzt die Positionen aus der Aufnahme. Sie fragt den aktuellen Standort deines Telefons oder Tablets nicht ab.
+
+Du kannst Dateien oder Ordner über die Android-Dateiauswahl freigeben. Die App kann sich den Lesezugriff merken, um die Quelle erneut zu öffnen. Bei einem USB-Laufwerk fragt Android nach deiner Freigabe. Der Direktzugriff auf Rekorderlaufwerke ist schreibgeschützt.
+
+VPlayer Neo lädt keine Aufnahmen auf Server von Dornburg Reisen hoch. Die App erfordert kein Konto, enthält keine Werbung und verwendet keine eigene Nutzungsanalyse. Wir verkaufen keine Nutzerdaten.
+
+## Optionale Onlinekarte
+
+Die Strecke wird standardmäßig lokal gezeichnet. Ist Google Maps in deiner Version verfügbar, kannst du „Google Maps aktivieren“ in den Einstellungen wählen und dort wieder ausschalten. Erst beim Öffnen einer sichtbaren Karte mit GPS-Daten und aktiver Option startet die App die Kartenansicht von Google. Ohne Verbindung steht dir die lokale Strecke zur Verfügung.
+
+Für die Darstellung übergibt die App dem Google Maps SDK die Positionen der angezeigten Fahrt und den Kartenausschnitt. Die App übergibt keine Videodateien an Google. Die angefragten Ausschnitte und Zoomstufen können den Verlauf einer Fahrt erkennen lassen. Das SDK erfasst die IP-Adresse, eine pseudonyme SDK-Kennung, Geräte- und Anfragedaten sowie bei Fehlern Absturz- und Diagnosedaten. Google kann Karteninteraktionen wie Verschieben und Zoomen erfassen. Google verwendet diese Daten unter anderem für die Bereitstellung, Nutzungsstatistik, Stabilität und Verbesserung seiner Dienste.
+
+Es gelten die Google-Datenschutzerklärung unter https://policies.google.com/privacy und die Nutzungsbedingungen von Google Maps unter https://www.google.com/help/terms_maps/. Angaben zum SDK findest du unter https://developers.google.com/maps/documentation/android-sdk/play-data-disclosure.
+
+## Speicherung, Weitergabe und Löschung
+
+Die App speichert Einstellungen und zuletzt verwendete Pfade im App-Speicher. Kartenbilder, Vorschaudaten, temporäre Datenbankkopien und die Demo können im Cache liegen. Lokale Diagnosemeldungen können Pfade und Geräteinformationen enthalten. Bei einem Absturz kann die App die letzten Meldungen bis zum nächsten Start zwischenspeichern. Prüfe den Inhalt, bevor du Diagnosedaten kopierst oder weitergibst.
+
+Du kannst den Cache und die App-Daten über die Android-Einstellungen löschen. Beim Löschen der App-Daten oder bei der Deinstallation gehen die gespeicherten App-Einstellungen verloren. Originale bleiben auf der gewählten Quelle. Fotos und Exporte unter Download/VPlayer Neo können unabhängig von der App erhalten bleiben. Lösche sie bei Bedarf in der Dateien-App. Für eine Weitergabe oder Sicherung über andere Apps und Dienste gelten deren Datenschutzregeln.
+
+Öffne und exportiere nur Aufnahmen, für die du berechtigt bist. Bei Fragen zu einer konkreten Aufnahme wende dich an die für die Aufzeichnung verantwortliche Stelle.
+
+---
+
+# Privacy policy for VPlayer Neo on Android
+
+Updated 13 December 2026 · Android build 10301
+
+Dornburg Reisen GmbH & Co. KG is the contact for this app. For privacy questions or requests concerning your rights, email Info@dornburg-reisen.de.
+
+## Recordings and device access
+
+VPlayer Neo processes the recordings you open on your device. They may include people, vehicle data, timestamps, events and recorded GPS positions. The app uses positions from the recording and does not request the current location of your phone or tablet.
+
+You can grant access to files or folders using the Android system picker. The app may retain read access to reopen the source. Android asks for permission to access USB drives. Direct access to recorder drives is read-only.
+
+VPlayer Neo does not upload recordings to Dornburg Reisen. The app requires no account and does not serve ads or run its own usage analytics. We do not sell user data.
+
+## Optional online maps
+
+The track is drawn locally by default. If Google Maps is available in your build, you can turn “Enable Google Maps” on or off in Settings. The app starts the Google map view only when the option is enabled and a visible map has GPS data. The local track remains available without a connection.
+
+To draw the route, the app passes recorded positions and the map viewport to the Google Maps SDK. It does not pass video files to Google. Requested areas and zoom levels may reveal the route. The SDK collects the IP address, a pseudonymous SDK identifier, device and request metadata and, in case of failures, crash and diagnostic data. Google may collect map interactions such as panning and zooming. Google uses this information to provide its services, measure usage, improve stability and enhance its services.
+
+See Google's privacy policy at https://policies.google.com/privacy and Google Maps terms at https://www.google.com/help/terms_maps/. SDK details are available at https://developers.google.com/maps/documentation/android-sdk/play-data-disclosure.
+
+## Storage, sharing and deletion
+
+The app stores settings and recent paths in app storage. Map images, previews, temporary database copies and demo data may be cached. Local diagnostics can contain paths and device information. If the app crashes, it may keep recent messages until the next launch. Check diagnostics before copying or sharing them.
+
+You can clear the cache and app data in Android settings. Clearing app data or uninstalling the app removes saved settings. Originals remain at the source. Snapshots and exports in Download/VPlayer Neo may remain after uninstalling. Delete these separately in your file manager. Sharing or backing up files through other apps and services is subject to their own privacy policies.
+
+Only open and export recordings you are authorized to use. For questions about an individual recording, contact the organization responsible for recording it.
+
+---
+
+# Frühere Fassung · Android-Build 10300 (OpenStreetMap)
+
+**Für Build 10301 mit Google Maps gilt die Erklärung oben.** Die nachstehende Fassung gilt nur für den vorherigen Android-Build 10300.
+
+**For build 10301 with Google Maps, see the policy above.** The following version applies only to Android build 10300.
+
+# Datenschutzerklärung für VPlayer Neo auf Android
+
 Stand 12. Dezember 2026 · Version 1.3.0
 
 Dornburg Reisen GmbH & Co. KG ist Ansprechpartner für die App. Fragen zum Datenschutz und zur Ausübung deiner Rechte kannst du an Info@dornburg-reisen.de richten.

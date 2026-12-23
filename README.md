@@ -4,18 +4,18 @@ Videos von C7K/AMR-Fahrzeugrekordern (IMF) und Nextbase 522GW (MP4) auf dem eige
 
 ## Downloads
 
-[Alle Desktop-Pakete und Prüfsummen](https://github.com/schmitzi8/vplayer-neo-releases/releases/latest) · [Neuerungen in 1.4.0](https://github.com/schmitzi8/vplayer-neo-releases/releases/tag/v1.4.0)
+[Alle Desktop-Pakete und Prüfsummen](https://github.com/schmitzi8/vplayer-neo-releases/releases/latest) · [Neuerungen in 1.5.0](https://github.com/schmitzi8/vplayer-neo-releases/releases/tag/v1.5.0)
 
 | System | Installation |
 | --- | --- |
 | Windows 10 oder 11, 64 Bit | Das Setup mit der Endung `.exe` ausführen. |
 | macOS ab 12, Intel oder Apple Silicon | DMG öffnen und VPlayer Neo nach „Programme“ ziehen. |
 | Linux x86-64 | DEB für Ubuntu ab 24.04 oder Debian ab 13 verwenden. Alternativ das Archiv entpacken und `./vplayer-neo` starten. |
-| Android ab 11 | Android 1.4.0 ist noch nicht im Play Store freigegeben. [Datenschutzerklärung](Android-Privacy.md) |
+| Android ab 11 | Android 1.5.0 ist noch nicht im Play Store freigegeben. [Datenschutzerklärung](Android-Privacy.md) |
 
-## Bedienungsanleitung 1.4.0
+## Bedienungsanleitung 1.5.0
 
-**[PDF öffnen · 30 Seiten](Handbuch/1.4.0/VPlayer-Neo-Bedienungsanleitung-Dornburg-Reisen.pdf)**  ·  **[PDF und HTML als ZIP herunterladen](https://github.com/schmitzi8/vplayer-neo-releases/raw/refs/heads/main/Handbuch/1.4.0/VPlayer-Neo-1.4.0-Handbuch.zip)**
+**[PDF öffnen · 30 Seiten](Handbuch/1.5.0/VPlayer-Neo-Bedienungsanleitung-Dornburg-Reisen.pdf)**  ·  **[PDF und HTML als ZIP herunterladen](https://github.com/schmitzi8/vplayer-neo-releases/raw/refs/heads/main/Handbuch/1.5.0/VPlayer-Neo-1.5.0-Handbuch.zip)**
 
 Entpacken Sie das ZIP vollständig. Öffnen Sie `index.html` neben dem Ordner `img`. Die Anleitung funktioniert offline. Das Inhaltsverzeichnis führt direkt zu den Kapiteln. Die Originalbilder öffnen sich per Klick.
 

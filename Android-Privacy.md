@@ -1,6 +1,6 @@
 # Datenschutzerklärung für VPlayer Neo auf Android
 
-Stand 23. Dezember 2026 · Version 1.5.0 (10500)
+Stand 24. Dezember 2026 · Version 1.5.1 (10501)
 
 Dornburg Reisen GmbH & Co. KG ist Ansprechpartner für die App. Fragen zum Datenschutz und zur Ausübung deiner Rechte kannst du an Info@dornburg-reisen.de richten.
 
@@ -30,7 +30,7 @@ Du kannst den Cache und die App-Daten über die Android-Einstellungen löschen. 
 
 # Privacy policy for VPlayer Neo on Android
 
-Updated 23 December 2026 · Version 1.5.0 (10500)
+Updated 24 December 2026 · Version 1.5.1 (10501)
 
 Dornburg Reisen GmbH & Co. KG is the contact for this app. For privacy questions or requests concerning your rights, email Info@dornburg-reisen.de.
 

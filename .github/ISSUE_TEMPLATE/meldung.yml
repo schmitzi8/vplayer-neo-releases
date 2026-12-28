@@ -1,0 +1,35 @@
+name: Fehler oder Frage
+description: Ein Problem mit VPlayer Neo melden oder eine Frage stellen
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Diese Meldung ist öffentlich.** Auch gelöschte Anhänge können bereits kopiert worden sein. Beschreiben Sie das Problem ohne echte Aufnahmen und Fahrzeugdaten.
+  - type: checkboxes
+    id: datenschutz
+    attributes:
+      label: Datenschutz
+      description: Bitte Text, Bildschirmfotos und Anhänge vor dem Absenden prüfen.
+      options:
+        - label: Die Meldung enthält keine Aufnahmen und keine Bilder daraus, auf denen Personen, Kennzeichen oder Orte erkennbar sind.
+          required: true
+        - label: Die Meldung enthält keine GPS-Koordinaten, Routen oder exportierten Messwerte (CSV, GPX).
+          required: true
+        - label: Die Meldung enthält keine Seriennummern, Fahrzeugnamen oder Zugangsdaten.
+          required: true
+        - label: Diagnosetexte habe ich gelesen und persönliche Angaben sowie Dateipfade entfernt.
+          required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version und System
+      placeholder: z. B. 1.5.1 unter Windows 11
+    validations:
+      required: true
+  - type: textarea
+    id: beschreibung
+    attributes:
+      label: Was ist passiert?
+      description: Welche Schritte führen zum Problem, was haben Sie erwartet?
+    validations:
+      required: true

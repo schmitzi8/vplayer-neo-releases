@@ -1,6 +1,6 @@
 # Datenschutzerklärung für VPlayer Neo auf Android
 
-Stand 24. Dezember 2026 · Version 1.5.1 (10501)
+Stand 28. Dezember 2026 · Version 1.5.1 (10501)
 
 Dornburg Reisen GmbH & Co. KG ist Ansprechpartner für die App. Fragen zum Datenschutz und zur Ausübung deiner Rechte kannst du an Info@dornburg-reisen.de richten.
 
@@ -24,13 +24,15 @@ Die App speichert Einstellungen und zuletzt verwendete Pfade im App-Speicher. Ka
 
 Du kannst den Cache und die App-Daten über die Android-Einstellungen löschen. Beim Löschen der App-Daten oder bei der Deinstallation gehen die gespeicherten App-Einstellungen verloren. Originale bleiben auf der gewählten Quelle. Fotos und Exporte unter Download/VPlayer Neo können unabhängig von der App erhalten bleiben. Lösche sie bei Bedarf in der Dateien-App. Für eine Weitergabe oder Sicherung über andere Apps und Dienste gelten deren Datenschutzregeln.
 
+Einstellungen und bis zu fünf zuletzt geöffnete Quellen bleiben gespeichert, bis du die App-Daten löschst oder die App deinstallierst. Kartenbilder, die Demo und aus Aufnahmen gelesene Routen mit GPS-Positionen, Zeit und Geschwindigkeit haben im Cache keine feste Löschfrist. Sie bleiben, bis du den Cache leerst, die App deinstallierst oder Android den Cache bei knappem Speicher bereinigt. Temporäre Datenbankkopien löscht die App direkt nach dem Auslesen. Wird das Kopieren oder Auslesen unterbrochen, können sie ohne feste Löschfrist im Cache verbleiben. Zwischengespeicherte Absturzmeldungen löscht die App beim nächsten Start.
+
 Öffne und exportiere nur Aufnahmen, für die du berechtigt bist. Bei Fragen zu einer konkreten Aufnahme wende dich an die für die Aufzeichnung verantwortliche Stelle.
 
 ---
 
 # Privacy policy for VPlayer Neo on Android
 
-Updated 24 December 2026 · Version 1.5.1 (10501)
+Updated 28 December 2026 · Version 1.5.1 (10501)
 
 Dornburg Reisen GmbH & Co. KG is the contact for this app. For privacy questions or requests concerning your rights, email Info@dornburg-reisen.de.
 
@@ -54,17 +56,19 @@ The app stores settings and recent paths in app storage. Map images, previews, t
 
 You can clear the cache and app data in Android settings. Clearing app data or uninstalling the app removes saved settings. Originals remain at the source. Snapshots and exports in Download/VPlayer Neo may remain after uninstalling. Delete these separately in your file manager. Sharing or backing up files through other apps and services is subject to their own privacy policies.
 
+Settings and up to five recently opened sources are kept until you clear the app data or uninstall the app. Map images, the demo and routes read from recordings, including GPS positions, time and speed, have no fixed deletion period in the cache. They remain until you clear the cache, uninstall the app or Android clears the cache when storage runs low. The app deletes temporary database copies right after reading them. If copying or reading is interrupted, copies may remain in the cache with no fixed deletion period. The app deletes saved crash messages at the next launch.
+
 Only open and export recordings you are authorized to use. For questions about an individual recording, contact the organization responsible for recording it.
 
 ---
 
 # Frühere Fassungen / Previous versions
 
-Die folgenden Angaben gelten ausschließlich für die früheren Builds 10301 und 10300. / The following information applies only to earlier builds 10301 and 10300.
+Die folgenden Angaben gelten ausschließlich für die früheren Versionen 1.3.1 (10301) und 1.3.0 (10300). / The following information applies only to earlier versions 1.3.1 (10301) and 1.3.0 (10300).
 
 # Datenschutzerklärung für VPlayer Neo auf Android
 
-Stand 13. Dezember 2026 · Android-Build 10301
+Stand 13. Dezember 2026 · Version 1.3.1 (10301)
 
 Dornburg Reisen GmbH & Co. KG ist Ansprechpartner für die App. Fragen zum Datenschutz und zur Ausübung deiner Rechte kannst du an Info@dornburg-reisen.de richten.
 
@@ -98,7 +102,7 @@ Du kannst den Cache und die App-Daten über die Android-Einstellungen löschen. 
 
 # Privacy policy for VPlayer Neo on Android
 
-Updated 13 December 2026 · Android build 10301
+Updated 13 December 2026 · Version 1.3.1 (10301)
 
 Dornburg Reisen GmbH & Co. KG is the contact for this app. For privacy questions or requests concerning your rights, email Info@dornburg-reisen.de.
 
@@ -130,15 +134,15 @@ Only open and export recordings you are authorized to use. For questions about a
 
 ---
 
-# Frühere Fassung · Android-Build 10300 (OpenStreetMap)
+# Frühere Fassung · Version 1.3.0 (10300) mit OpenStreetMap
 
-**Für Build 10301 mit Google Maps gilt die Erklärung oben.** Die nachstehende Fassung gilt nur für den vorherigen Android-Build 10300.
+**Für Version 1.3.1 (10301) mit Google Maps gilt die Fassung vom 13. Dezember 2026.** Die nachstehende Fassung gilt nur für Version 1.3.0 (10300).
 
-**For build 10301 with Google Maps, see the policy above.** The following version applies only to Android build 10300.
+**For version 1.3.1 (10301) with Google Maps, see the policy updated 13 December 2026.** The following policy applies only to version 1.3.0 (10300).
 
 # Datenschutzerklärung für VPlayer Neo auf Android
 
-Stand 12. Dezember 2026 · Version 1.3.0
+Stand 12. Dezember 2026 · Version 1.3.0 (10300)
 
 Dornburg Reisen GmbH & Co. KG ist Ansprechpartner für die App. Fragen zum Datenschutz und zur Ausübung deiner Rechte kannst du an Info@dornburg-reisen.de richten.
 
@@ -168,7 +172,7 @@ Du kannst den Cache und die App-Daten über die Android-Einstellungen löschen. 
 
 # Privacy policy for VPlayer Neo on Android
 
-Updated 12 December 2026 · Version 1.3.0
+Updated 12 December 2026 · Version 1.3.0 (10300)
 
 Dornburg Reisen GmbH & Co. KG is the contact for this app. For privacy questions or requests concerning your rights, email Info@dornburg-reisen.de.
 
